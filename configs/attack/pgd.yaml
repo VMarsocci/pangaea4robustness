@@ -1,0 +1,9 @@
+# Linf, z-score units (see fgsm.yaml). Madry-style step alpha = 2.5 * epsilon / steps (set when alpha is null),
+# uniform random start in the eps-ball, per-sample max-loss iterate returned.
+name: pgd
+epsilon: 0.1
+mask_ratio: 1.0
+kwargs:
+  steps: 20
+  alpha: null
+  random_start: true

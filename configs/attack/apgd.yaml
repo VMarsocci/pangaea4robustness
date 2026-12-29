@@ -1,0 +1,9 @@
+# APGD-CE (Croce & Hein 2020), Linf, z-score units (see fgsm.yaml). Matches AutoAttack "standard" APGD-CE:
+# 100 iterations, 1 restart, rho 0.75, initial step 2*eps, momentum 0.75.
+name: apgd
+epsilon: 0.1
+mask_ratio: 1.0
+kwargs:
+  steps: 100
+  restarts: 1
+  rho: 0.75

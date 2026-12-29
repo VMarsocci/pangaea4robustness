@@ -1,0 +1,20 @@
+**/__pycache__/
+*.egg-info
+.venv
+.vscode
+.idea
+
+# data, weights and outputs live outside the repo (symlinks or folders, never committed)
+data
+data/*
+pretrained_models
+pretrained/
+results
+outputs/
+work-dir/
+wandb/
+
+
+*.log
+*.log-0
+*.stdout

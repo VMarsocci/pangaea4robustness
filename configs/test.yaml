@@ -1,0 +1,26 @@
+train: false
+work_dir: ""
+seed: 234
+use_wandb: false
+
+# TRAINING
+num_workers: 1
+batch_size: 8
+
+
+# EXPERIMENT
+use_final_ckpt: false
+finetune: false
+ckpt_dir: ???
+
+# Optional cross-testing overrides
+cross_test_dataset: null
+cross_test_root_path: null
+cross_test_preprocessing: null
+test_log_name: null
+
+# Optional adversarial-cache overrides (evaluate against precomputed perturbations, e.g. black-box
+# transfer / cross-modal transfer -- see generate_adversarial_samples.py)
+adv_cache_dir: null
+adv_ratio: 1.0
+

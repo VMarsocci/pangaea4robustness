@@ -1,0 +1,7 @@
+# Linf budgets are in z-score units: perturbations are added after NormalizeMeanStd
+# (configs/preprocessing/*.yaml), so eps corresponds to eps * data_std[band] in native units
+# (see tools/eps_physical_units.py).
+name: fgsm
+epsilon: 0.1
+mask_ratio: 1.0
+kwargs: {}

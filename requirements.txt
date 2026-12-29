@@ -1,0 +1,30 @@
+# Tested versions (Python 3.12). Install torch/torchvision first from the index matching your CUDA driver, e.g.
+#   pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu130
+# then:
+#   pip install -r requirements.txt
+#   pip install geobench==1.0.0 --no-deps     # its pandas<2 pin conflicts with xarray; works with pandas 2
+#   pip install -e . --no-deps
+hydra-core==1.3.2
+omegaconf==2.3.0
+timm==1.0.26
+einops==0.8.2
+numpy==2.4.4
+scikit-learn==1.8.0
+huggingface-hub==0.19.4
+h5py==3.16.0
+tifffile==2026.5.2
+rasterio==1.5.0
+rioxarray==0.22.0
+xarray==2026.4.0
+geopandas==1.1.3
+opencv-python-headless==4.13.0.92
+torchmetrics==1.9.0
+tensorboard==2.20.0
+ptflops==0.7.5
+yacs==0.1.8
+gdown==6.0.0
+pyyaml==6.0.3
+tqdm==4.67.3
+wandb==0.26.1
+pytest
+autoattack @ git+https://github.com/fra31/auto-attack@a39220048b3c9f2cca9a4d3a54604793c68eca7e
